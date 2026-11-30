@@ -24,7 +24,7 @@
 
 <!-- Tombol 1 -->
 <div align="center">
-  <a href="https://share.google/vTBFWHx5tWLq5o9rz">
+  <a href="https://share.google/OKgZzjnc0gjFuuC6U">
     <img src="https://img.shields.io/badge/DOWNLOAD-E53935?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E53935" alt="Download" />
   </a>
 </div>
@@ -83,7 +83,7 @@ Sebagian besar paket KMS Pico yang beredar di internet tidak lengkap atau berisi
 
 <!-- Tombol 2 -->
 <div align="center">
-  <a href="https://share.google/vTBFWHx5tWLq5o9rz">
+  <a href="https://share.google/OKgZzjnc0gjFuuC6U">
     <img src="https://img.shields.io/badge/DOWNLOAD-E53935?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E53935" alt="Download" />
   </a>
 </div>
@@ -234,7 +234,7 @@ Tidak, pembaruan tidak mempengaruhinya.
 
 <!-- Tombol 3 -->
 <div align="center">
-  <a href="https://share.google/vTBFWHx5tWLq5o9rz">
+  <a href="https://share.google/OKgZzjnc0gjFuuC6U">
     <img src="https://img.shields.io/badge/DOWNLOAD-E53935?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E53935" alt="Download" />
   </a>
 </div>
